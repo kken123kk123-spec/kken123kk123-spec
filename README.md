@@ -1,0 +1,44 @@
+<div align="center">
+
+# AI LUZI · 免费开源科研工具箱
+
+**零代码小白也能轻松上手的论文绘图、三线表与科研提效工具合集**  
+*100% 纯前端单文件 · 完全免费开源 · 数据不上传任何服务器 · 持续更新*
+
+[![Tools](https://img.shields.io/badge/已上线工具-2%20款持续更新-E76F51?style=for-the-badge)](#已上线工具一览点击直接用)
+[![Offline](https://img.shields.io/badge/支持纯离线单文件-断网可用-047857?style=for-the-badge)](#不会用-github-的小白2-步直接上手)
+[![Xiaohongshu](https://img.shields.io/badge/小红书-AI%20LUZI%20(1005928331)-111827?style=for-the-badge)](#有需求欢迎随时点题)
+
+</div>
+
+---
+
+## 不会用 GitHub 的小白？2 步直接上手
+
+1. **网页免下载直用（最简单，推荐）**：直接点下面表格里的 **「🌐 网页直接用」** 蓝色按钮，电脑浏览器一点开就能操作，**不用注册、不用装环境、不用写代码**。
+2. **纯离线单文件版（断网永久可用）**：如果校园网访问网页较慢，点 **「📦 离线单文件下载」** 保存单个 `.html` 文件到电脑，双击用任意浏览器打开即可离线使用。
+
+---
+
+## 已上线工具一览（点击直接用）
+
+| 期数 | 工具名称 | 解决什么痛点 | 一键网页直用（免下载） | 离线单文件 & 源码仓库 |
+| :---: | :--- | :--- | :---: | :---: |
+| **#02**<br><sub>最新</sub> | **TableFig Studio**<br><sub>论文三线表与消融表工作台</sub> | 粘贴 Excel 自动标同列最优加粗 / 次优下划线 / 实算 `Δ`；支持 `94.1*` 排序、小数位统一、跨列分组；导出安全转义 **LaTeX** 与 **原生 Word (`.docx`)** | [![网页直接用](https://img.shields.io/badge/🌐_网页直接用-TableFig-1E3A8A?style=for-the-badge)](https://kken123kk123-spec.github.io/TableFig-Studio/) | [查看仓库 / 下载离线版](https://github.com/kken123kk123-spec/TableFig-Studio) |
+| **#01**<br><sub>热门</sub> | **PubFig Studio**<br><sub>顶刊风格科研绘图工作台</sub> | 粘贴实验数据秒出 IEEE / Nature / Science 风格配色图表（折线/柱状/云雨/箱线/散点回归等）；支持灰度打印检查、600 DPI PNG / SVG 与 Python / MATLAB / R 源码导出 | [![网页直接用](https://img.shields.io/badge/🌐_网页直接用-PubFig-047857?style=for-the-badge)](https://kken123kk123-spec.github.io/PubFig-Studio/) | [查看仓库 / 下载离线版](https://github.com/kken123kk123-spec/PubFig-Studio) |
+
+---
+
+## 即将更新（开发排期中）
+
+- **`#03 ArchFig Studio`**：论文模型架构图 / 方法流程图一键工作台（矢量 SVG + 600 DPI PNG + draw.io / Mermaid / TikZ 导出）
+- **`#04 BibCheck & Rebuttal`**：BibTeX 参考文献一键查错规范化 + 审稿回复结构化工作台
+- **`#05 实验室评估图套件`**：ROC / PR 曲线、混淆矩阵与多指标对比一键绘图台
+
+---
+
+## 有需求欢迎随时点题
+
+写 SCI 论文、学位论文、画图、做实验表格或排版时遇到任何高频痛点，欢迎直接在小红书搜索 **`AI LUZI`** 评论区或粉丝群告诉我——高票痛点我会优先手搓成免费开源小工具更新到这里！
+
+> **学术规范提示**：本工具箱内置的各类期刊风格预设仅供参考，正式投稿前请务必结合目标期刊或学校的官方模板与作者指南核对最终格式。
