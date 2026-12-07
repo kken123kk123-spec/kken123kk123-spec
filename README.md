@@ -15,8 +15,8 @@
 
 ## 不会用 GitHub 的小白？2 步直接上手
 
-1. **网页免下载直用（最简单，推荐）**：直接点下面表格里的 **「🌐 网页直接用」** 蓝色按钮，电脑浏览器一点开就能操作，**不用注册、不用装环境、不用写代码**。
-2. **纯离线单文件版（断网永久可用）**：如果校园网访问网页较慢，点 **「📦 离线单文件下载」** 保存单个 `.html` 文件到电脑，双击用任意浏览器打开即可离线使用。
+1. **网页免下载直用（最简单，推荐）**：直接点下面表格里的 **「🌐 网页直接用」** 按钮，电脑浏览器一点开就能操作，**不用注册、不用装环境、不用写代码**。
+2. **纯离线单文件版（断网永久可用）**：如果校园网访问网页较慢，点 **「查看仓库 / 下载离线版」** 保存单个 `.html` 文件到电脑，双击用任意浏览器打开即可离线使用。
 
 ---
 
@@ -24,8 +24,8 @@
 
 | 期数 | 工具名称 | 解决什么痛点 | 一键网页直用（免下载） | 离线单文件 & 源码仓库 |
 | :---: | :--- | :--- | :---: | :---: |
-| **#02**<br><sub>最新</sub> | **TableFig Studio**<br><sub>论文三线表与消融表工作台</sub> | 粘贴 Excel 自动标同列最优加粗 / 次优下划线 / 实算 `Δ`；支持 `94.1*` 排序、小数位统一、跨列分组；导出安全转义 **LaTeX** 与 **原生 Word (`.docx`)** | [![网页直接用](https://img.shields.io/badge/🌐_网页直接用-TableFig-1E3A8A?style=for-the-badge)](https://kken123kk123-spec.github.io/TableFig-Studio/) | [查看仓库 / 下载离线版](https://github.com/kken123kk123-spec/TableFig-Studio) |
-| **#01**<br><sub>热门</sub> | **PubFig Studio**<br><sub>顶刊风格科研绘图工作台</sub> | 粘贴实验数据秒出 IEEE / Nature / Science 风格配色图表（折线/柱状/云雨/箱线/散点回归等）；支持灰度打印检查、600 DPI PNG / SVG 与 Python / MATLAB / R 源码导出 | [![网页直接用](https://img.shields.io/badge/🌐_网页直接用-PubFig-047857?style=for-the-badge)](https://kken123kk123-spec.github.io/PubFig-Studio/) | [查看仓库 / 下载离线版](https://github.com/kken123kk123-spec/PubFig-Studio) |
+| **#01**<br><sub>v2.4 刚升级</sub> | **PubFig Studio**<br><sub>顶刊风格科研绘图工作台</sub> | **新增 Elsevier（爱思唯尔）与 PRL / APS 物理顶刊预设**！覆盖 IEEE / Elsevier / PRL / Nature / Science / CVPR 6 套风格；真连续数值轴 + 灰度验图 + `600/1000 DPI` PNG（含 `pHYs`）/ 物理 `mm` SVG & PDF + Python / MATLAB / R 源码导出 | [![网页直接用](https://img.shields.io/badge/🌐_网页直接用-PubFig_v2.4-047857?style=for-the-badge)](https://kken123kk123-spec.github.io/PubFig-Studio/) | [查看仓库 / 下载离线版](https://github.com/kken123kk123-spec/PubFig-Studio) |
+| **#02**<br><sub>已上线</sub> | **TableFig Studio**<br><sub>论文三线表与消融表工作台</sub> | 粘贴 Excel 自动标同列最优加粗 / 次优下划线 / 实算 `Δ`；支持 `94.1*` 排序、小数位统一、跨列分组；导出安全转义 **LaTeX** 与 **原生 Word (`.docx`)** | [![网页直接用](https://img.shields.io/badge/🌐_网页直接用-TableFig-1E3A8A?style=for-the-badge)](https://kken123kk123-spec.github.io/TableFig-Studio/) | [查看仓库 / 下载离线版](https://github.com/kken123kk123-spec/TableFig-Studio) |
 
 ---
 
